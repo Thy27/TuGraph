@@ -1,16 +1,13 @@
 # TuGraph – Chương 5: Các chức năng của TuGraph
 
-Các câu truy vấn Cypher dùng trong Chương 5 của tiểu luận *Tìm hiểu hệ quản trị cơ sở dữ liệu đồ thị TuGraph và triển khai mô hình mạng xã hội để phân tích quan hệ bạn bè* (môn Lý thuyết đồ thị, UEH).
-
-Thực hiện: Lê Mai Thy
 
 ## Nội dung
 
 | File | Nội dung |
 |---|---|
-| `01_quan_ly_du_lieu.cypher` | Mục 5.1: tạo đỉnh, tạo cạnh, cập nhật thuộc tính, xóa cạnh, xóa đỉnh (DETACH DELETE), truy xuất dữ liệu |
-| `02_truy_van_du_lieu.cypher` | Mục 5.2: truy vấn một đỉnh, cạnh liên kết, quan hệ hai cấp, lọc theo tuổi, đếm và thống kê theo thành phố |
-| `03_kiem_tra_du_lieu.cypher` | Kiểm tra dữ liệu trên TuGraph Browser: liệt kê nhãn, đếm đỉnh theo nhãn, đếm cạnh theo loại |
+| `Quản lý.cypher` | Mục 5.1: tạo đỉnh, tạo cạnh, cập nhật thuộc tính, xóa cạnh, xóa đỉnh (DETACH DELETE), truy xuất dữ liệu |
+| `Truy Vấn.cypher` | Mục 5.2: truy vấn một đỉnh, cạnh liên kết, quan hệ hai cấp, lọc theo tuổi, đếm và thống kê theo thành phố |
+| `Kiểm tra.cypher` | Kiểm tra dữ liệu trên TuGraph Browser: liệt kê nhãn, đếm đỉnh theo nhãn, đếm cạnh theo loại |
 
 ## Cách chạy
 
